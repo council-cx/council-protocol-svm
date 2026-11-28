@@ -7,13 +7,13 @@ resolution = true
 skip-lint = false
 
 [programs.localnet]
-council_protocol_svm = "969Neoue9MronuxmMb6mNfJruUr3V7DLzbRc3942BiEJ"
+council_protocol_svm = "CsA1mHyNvaAwweozTq8caYaaWysw24sHBJUqYpCzd6Xw"
 
 [provider]
 cluster = "localnet"
 wallet = "~/.config/solana/id.json"
 
 [scripts]
-test = "cargo test"
+test = "anchor build && cargo test --workspace --all-targets"
 
 [hooks]

@@ -9,7 +9,7 @@ pub use constants::*;
 pub use instructions::*;
 pub use state::*;
 
-declare_id!("969Neoue9MronuxmMb6mNfJruUr3V7DLzbRc3942BiEJ");
+declare_id!("CsA1mHyNvaAwweozTq8caYaaWysw24sHBJUqYpCzd6Xw");
 
 #[program]
 pub mod council_protocol_svm {
