@@ -1,5 +1,9 @@
 # Council protocol for the SVM
 
+## Important 🚨
+
+This codebase is still Work In Progress (WIP). Currently it only contains boilerplate code. If you are interested in the Council protocol please check the [EVM implementation](https://github.com/council-cx/council-protocol-evm)
+
 ## Prerequisites
 
 - Rust 1.89.0
